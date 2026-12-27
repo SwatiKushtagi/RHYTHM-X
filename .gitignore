@@ -1,20 +1,18 @@
-# Python environment
 venv/
 .venv/
-
-# Python cache
 __pycache__/
 *.pyc
+datasets/
 
-# Secrets
+# Large processed data
+*.npy
+*.npz
+
+# Model files
+*.keras
+*.h5
+*.pkl
+*.joblib
+
 .env
 .streamlit/secrets.toml
-
-# IDE and system files
-.vscode/
-.DS_Store
-
-# Temporary files
-*.log
-
-datasets/
