@@ -1,0 +1,2 @@
+accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,test_loss,test_samples,num_classes,training_samples,original_training_samples,augmented_training_samples
+0.15789473684210525,0.3333333333333333,0.05263157894736842,0.3333333333333333,0.0909090909090909,0.043062200956937795,1.1112028360366821,76,3,558,353,205

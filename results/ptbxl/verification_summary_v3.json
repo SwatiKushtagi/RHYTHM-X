@@ -1,0 +1,118 @@
+{
+    "model": "PTB-XL CNN-BiLSTM V3",
+    "model_path": "S:\\ECG_Multimodel\\models\\ptbxl_cnn_bilstm_best_v3.keras",
+    "test_samples": 1650,
+    "input_shape": [
+        1650,
+        5000,
+        12
+    ],
+    "model_input_shape": [
+        null,
+        5000,
+        12
+    ],
+    "model_output_shape": [
+        null,
+        5
+    ],
+    "accuracy": 0.7624242424242424,
+    "accuracy_percent": 76.24242424242425,
+    "classes": [
+        "NORM",
+        "MI",
+        "HYP",
+        "CD",
+        "STTC"
+    ],
+    "classification_report": {
+        "NORM": {
+            "precision": 0.7901701323251418,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.848730964467005,
+            "support": 912.0
+        },
+        "MI": {
+            "precision": 0.7633136094674556,
+            "recall": 0.50390625,
+            "f1-score": 0.6070588235294118,
+            "support": 256.0
+        },
+        "HYP": {
+            "precision": 0.1875,
+            "recall": 0.05357142857142857,
+            "f1-score": 0.08333333333333333,
+            "support": 56.0
+        },
+        "CD": {
+            "precision": 0.7398843930635838,
+            "recall": 0.6956521739130435,
+            "f1-score": 0.7170868347338936,
+            "support": 184.0
+        },
+        "STTC": {
+            "precision": 0.6923076923076923,
+            "recall": 0.6694214876033058,
+            "f1-score": 0.680672268907563,
+            "support": 242.0
+        },
+        "accuracy": 0.7624242424242424,
+        "macro avg": {
+            "precision": 0.6346351654327748,
+            "recall": 0.567843601350889,
+            "f1-score": 0.5873764449942414,
+            "support": 1650.0
+        },
+        "weighted avg": {
+            "precision": 0.7455882633735509,
+            "recall": 0.7624242424242424,
+            "f1-score": 0.7459291101519827,
+            "support": 1650.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            836,
+            22,
+            7,
+            21,
+            26
+        ],
+        [
+            75,
+            129,
+            1,
+            17,
+            34
+        ],
+        [
+            42,
+            2,
+            3,
+            3,
+            6
+        ],
+        [
+            44,
+            5,
+            1,
+            128,
+            6
+        ],
+        [
+            61,
+            11,
+            4,
+            4,
+            162
+        ]
+    ],
+    "roc_auc": {
+        "NORM": 0.8984943303380403,
+        "MI": 0.9235310930774749,
+        "HYP": 0.7556461731493099,
+        "CD": 0.9075086007473753,
+        "STTC": 0.9292414068369647
+    },
+    "macro_roc_auc": 0.882884320829833
+}

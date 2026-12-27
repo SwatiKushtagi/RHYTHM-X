@@ -1,0 +1,23 @@
+{
+  "dataset": "PTB-XL",
+  "input_shape": [
+    5000,
+    12
+  ],
+  "num_classes": 5,
+  "class_names": [
+    "NORM",
+    "MI",
+    "HYP",
+    "CD",
+    "STTC"
+  ],
+  "batch_size": 32,
+  "epochs": 30,
+  "architecture": "CNN-BiLSTM",
+  "normalization": "per-lead per-record z-score",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "test_accuracy": 0.7454545497894287,
+  "test_loss": 0.9726418256759644
+}

@@ -1,0 +1,15 @@
+{
+    "predicted_class": "NORM",
+    "class_index": 0,
+    "description": "Normal ECG",
+    "confidence": 0.9559068083763123,
+    "probabilities": {
+        "NORM": 0.9559068083763123,
+        "MI": 0.006558253895491362,
+        "HYP": 0.010840958915650845,
+        "CD": 0.020228685811161995,
+        "STTC": 0.006465403828769922
+    },
+    "true_class": "NORM",
+    "correct": true
+}

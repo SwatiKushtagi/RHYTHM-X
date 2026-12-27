@@ -1,0 +1,15 @@
+{
+    "predicted_class_id": 0,
+    "predicted_class": "N",
+    "description": "Normal beat",
+    "confidence": 0.9809768795967102,
+    "confidence_level": "High",
+    "probabilities": {
+        "N": 0.9809768795967102,
+        "S": 0.0062695215456187725,
+        "V": 0.002552236197516322,
+        "F": 0.009441359899938107,
+        "Q": 0.00076005031587556
+    },
+    "input_file": ".\\testing\\external\\mitbih_patient_01.csv"
+}

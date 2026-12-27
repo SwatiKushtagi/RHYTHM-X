@@ -1,0 +1,51 @@
+{
+    "model": "MITBIH_CNN_BiLSTM",
+    "input_shape": [
+        300,
+        1
+    ],
+    "num_classes": 5,
+    "classes": [
+        "N",
+        "S",
+        "V",
+        "F",
+        "Q"
+    ],
+    "class_descriptions": {
+        "N": "Normal",
+        "S": "Supraventricular ectopic",
+        "V": "Ventricular ectopic",
+        "F": "Fusion",
+        "Q": "Unknown/Paced"
+    },
+    "train_samples": 39222,
+    "validation_samples": 11776,
+    "test_samples": 49690,
+    "batch_size": 128,
+    "maximum_epochs": 30,
+    "epochs_completed": 9,
+    "test_accuracy": 0.8894546186355403,
+    "macro_precision": 0.31417768678305624,
+    "macro_recall": 0.33791295094695867,
+    "macro_f1": 0.3247219867629304,
+    "weighted_f1": 0.8837377503385216,
+    "balanced_accuracy": 0.33791295094695867,
+    "macro_roc_auc": 0.7159255424125961,
+    "roc_auc_per_class": {
+        "N": 0.8694927863347849,
+        "S": 0.6355845196891711,
+        "V": 0.9559890505729337,
+        "F": 0.39003104472456107,
+        "Q": 0.7285303107415299
+    },
+    "class_weights": {
+        "0": 1.0,
+        "1": 7.604787796359129,
+        "2": 3.732537446056267,
+        "3": 20.0,
+        "4": 20.0
+    },
+    "best_model": "S:\\ECG_Multimodel\\models\\mitbih\\mitbih_cnn_bilstm_best_v1.keras",
+    "final_model": "S:\\ECG_Multimodel\\models\\mitbih\\mitbih_cnn_bilstm_final_v1.keras"
+}

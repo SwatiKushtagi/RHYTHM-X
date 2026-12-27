@@ -1,0 +1,10 @@
+{
+    "total_records": 21799,
+    "successfully_processed": 21799,
+    "failed_records": 0,
+    "expected_samples_per_record": 1000,
+    "expected_leads_per_record": 12,
+    "sampling_frequency": 100,
+    "normalization": "global ECG z-score",
+    "chunk_size": 500
+}

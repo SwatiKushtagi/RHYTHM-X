@@ -1,0 +1,17 @@
+{
+    "model": "MITBIH_CNN_BiLSTM",
+    "model_path": "S:\\ECG_Multimodel\\models\\mitbih\\mitbih_cnn_bilstm_best_v1.keras",
+    "input_shape": "(None, 300, 1)",
+    "output_shape": "(None, 5)",
+    "test_samples": 49690,
+    "test_accuracy": 0.8894546186355403,
+    "test_accuracy_percent": 88.94546186355403,
+    "macro_roc_auc": 0.7159255464068436,
+    "class_names": [
+        "N",
+        "S",
+        "V",
+        "F",
+        "Q"
+    ]
+}

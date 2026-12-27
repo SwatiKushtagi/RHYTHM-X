@@ -1,0 +1,45 @@
+PTB-XL V3 MODEL INDEPENDENT VERIFICATION
+======================================================================
+
+Model: S:\ECG_Multimodel\models\ptbxl_cnn_bilstm_best_v3.keras
+
+Test samples: 1650
+Input shape: (1650, 5000, 12)
+Model input shape: (None, 5000, 12)
+Model output shape: (None, 5)
+
+Test Accuracy: 0.762424
+Test Accuracy (%): 76.24%
+
+CLASSIFICATION REPORT
+======================================================================
+              precision    recall  f1-score   support
+
+        NORM     0.7902    0.9167    0.8487       912
+          MI     0.7633    0.5039    0.6071       256
+         HYP     0.1875    0.0536    0.0833        56
+          CD     0.7399    0.6957    0.7171       184
+        STTC     0.6923    0.6694    0.6807       242
+
+    accuracy                         0.7624      1650
+   macro avg     0.6346    0.5678    0.5874      1650
+weighted avg     0.7456    0.7624    0.7459      1650
+
+
+CONFUSION MATRIX
+======================================================================
+[[836  22   7  21  26]
+ [ 75 129   1  17  34]
+ [ 42   2   3   3   6]
+ [ 44   5   1 128   6]
+ [ 61  11   4   4 162]]
+
+ROC-AUC
+======================================================================
+NORM: 0.898494
+MI: 0.923531
+HYP: 0.755646
+CD: 0.907509
+STTC: 0.929241
+
+Macro ROC-AUC: 0.882884

@@ -1,0 +1,26 @@
+PTB-XL CNN-BiLSTM V4
+======================================================================
+
+Test Loss: 0.741051
+Test Accuracy: 0.751515
+Test Accuracy (%): 75.15%
+
+Macro Precision: 0.627644
+Macro Recall: 0.560587
+Macro F1: 0.580515
+Weighted F1: 0.735215
+Balanced Accuracy: 0.560587
+
+Classification Report
+======================================================================
+              precision    recall  f1-score   support
+
+        NORM     0.7854    0.9068    0.8417       912
+          MI     0.7169    0.4648    0.5640       256
+         HYP     0.2105    0.0714    0.1067        56
+          CD     0.7561    0.6739    0.7126       184
+        STTC     0.6694    0.6860    0.6776       242
+
+    accuracy                         0.7515      1650
+   macro avg     0.6276    0.5606    0.5805      1650
+weighted avg     0.7350    0.7515    0.7352      1650

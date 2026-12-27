@@ -1,0 +1,6 @@
+record,sampling_frequency,channels,samples,duration_seconds,channel_names
+S:\ptb-xl\records100\00000\00001_lr,100,12,1000,10.0,"I,II,III,AVR,AVL,AVF,V1,V2,V3,V4,V5,V6"
+S:\ptb-xl\records100\00000\00002_lr,100,12,1000,10.0,"I,II,III,AVR,AVL,AVF,V1,V2,V3,V4,V5,V6"
+S:\ptb-xl\records100\00000\00003_lr,100,12,1000,10.0,"I,II,III,AVR,AVL,AVF,V1,V2,V3,V4,V5,V6"
+S:\ptb-xl\records100\00000\00004_lr,100,12,1000,10.0,"I,II,III,AVR,AVL,AVF,V1,V2,V3,V4,V5,V6"
+S:\ptb-xl\records100\00000\00005_lr,100,12,1000,10.0,"I,II,III,AVR,AVL,AVF,V1,V2,V3,V4,V5,V6"

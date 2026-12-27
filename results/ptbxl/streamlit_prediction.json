@@ -1,0 +1,18 @@
+{
+    "input_file": "patient_01.csv",
+    "original_shape": [
+        5000,
+        12
+    ],
+    "model": "PTBXL_CNN_BiLSTM_V3",
+    "predicted_class": "NORM",
+    "description": "Normal ECG",
+    "confidence": 0.9559068083763123,
+    "probabilities": {
+        "NORM": 0.9559068083763123,
+        "MI": 0.0065582506358623505,
+        "HYP": 0.010840958915650845,
+        "CD": 0.02022869512438774,
+        "STTC": 0.006465403828769922
+    }
+}

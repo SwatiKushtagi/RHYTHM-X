@@ -1,0 +1,16 @@
+MIT-BIH CNN-BiLSTM INDEPENDENT VERIFICATION
+======================================================================
+
+Test Accuracy: 88.95%
+
+              precision    recall  f1-score   support
+
+           N       0.94      0.95      0.94     44238
+           S       0.02      0.01      0.01      1837
+           V       0.61      0.73      0.66      3220
+           F       0.00      0.00      0.00       388
+           Q       0.00      0.00      0.00         7
+
+    accuracy                           0.89     49690
+   macro avg       0.31      0.34      0.32     49690
+weighted avg       0.88      0.89      0.88     49690

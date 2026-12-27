@@ -1,0 +1,29 @@
+{
+    "version": "v6",
+    "test_loss": 0.9763109683990479,
+    "test_accuracy": 0.6775757670402527,
+    "test_accuracy_percent": 67.75757670402527,
+    "macro_precision": 0.6247187678132372,
+    "macro_recall": 0.4730419187397617,
+    "macro_f1": 0.5052676007734436,
+    "weighted_f1": 0.6778895079338397,
+    "balanced_accuracy": 0.4730419187397617,
+    "roc_auc": {
+        "NORM": 0.8685057409784624,
+        "MI": 0.8807528918579627,
+        "HYP": 0.6700013443269404,
+        "CD": 0.8686791921229018,
+        "STTC": 0.8998344759579264
+    },
+    "class_weights": {
+        "NORM": 0.55,
+        "MI": 1.2,
+        "HYP": 2.0,
+        "CD": 1.4,
+        "STTC": 1.2
+    },
+    "training_samples": 12957,
+    "validation_samples": 1637,
+    "test_samples": 1650,
+    "epochs_completed": 11
+}

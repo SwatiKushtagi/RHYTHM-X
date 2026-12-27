@@ -1,0 +1,517 @@
+record,class_id,class_name,age,sex
+S0001,1,Myocardial Infarction,81.0,female
+S0002,1,Myocardial Infarction,81.0,female
+S0003,1,Myocardial Infarction,81.0,female
+S0004,1,Myocardial Infarction,58.0,female
+S0005,1,Myocardial Infarction,63.0,male
+S0006,1,Myocardial Infarction,69.0,male
+S0007,1,Myocardial Infarction,69.0,male
+S0008,1,Myocardial Infarction,74.0,male
+S0009,1,Myocardial Infarction,74.0,male
+S0010,1,Myocardial Infarction,74.0,male
+S0011,1,Myocardial Infarction,74.0,male
+S0012,1,Myocardial Infarction,74.0,male
+S0013,1,Myocardial Infarction,62.0,female
+S0014,1,Myocardial Infarction,62.0,female
+S0015,1,Myocardial Infarction,62.0,female
+S0016,1,Myocardial Infarction,70.0,male
+S0017,1,Myocardial Infarction,70.0,male
+S0018,1,Myocardial Infarction,70.0,male
+S0019,1,Myocardial Infarction,70.0,male
+S0020,1,Myocardial Infarction,60.0,male
+S0021,1,Myocardial Infarction,60.0,male
+S0022,1,Myocardial Infarction,60.0,male
+S0023,1,Myocardial Infarction,66.0,male
+S0024,1,Myocardial Infarction,46.0,male
+S0025,1,Myocardial Infarction,46.0,male
+S0026,1,Myocardial Infarction,46.0,male
+S0027,1,Myocardial Infarction,62.0,female
+S0028,1,Myocardial Infarction,62.0,female
+S0029,1,Myocardial Infarction,62.0,female
+S0030,1,Myocardial Infarction,62.0,female
+S0031,1,Myocardial Infarction,67.0,male
+S0032,1,Myocardial Infarction,67.0,male
+S0033,1,Myocardial Infarction,71.0,female
+S0034,1,Myocardial Infarction,71.0,female
+S0035,1,Myocardial Infarction,71.0,female
+S0036,1,Myocardial Infarction,75.0,male
+S0037,1,Myocardial Infarction,75.0,male
+S0038,1,Myocardial Infarction,75.0,male
+S0039,1,Myocardial Infarction,68.0,female
+S0040,1,Myocardial Infarction,68.0,female
+S0041,1,Myocardial Infarction,68.0,female
+S0042,1,Myocardial Infarction,63.0,male
+S0043,1,Myocardial Infarction,63.0,male
+S0044,1,Myocardial Infarction,63.0,male
+S0045,1,Myocardial Infarction,60.0,male
+S0046,1,Myocardial Infarction,60.0,male
+S0047,1,Myocardial Infarction,60.0,male
+S0048,1,Myocardial Infarction,60.0,male
+S0049,1,Myocardial Infarction,52.0,male
+S0050,1,Myocardial Infarction,52.0,male
+S0051,1,Myocardial Infarction,52.0,male
+S0052,1,Myocardial Infarction,57.0,male
+S0053,1,Myocardial Infarction,57.0,male
+S0054,1,Myocardial Infarction,57.0,male
+S0055,1,Myocardial Infarction,54.0,female
+S0056,1,Myocardial Infarction,54.0,female
+S0057,1,Myocardial Infarction,54.0,female
+S0058,1,Myocardial Infarction,67.0,male
+S0059,1,Myocardial Infarction,67.0,male
+S0060,1,Myocardial Infarction,67.0,male
+S0061,1,Myocardial Infarction,43.0,male
+S0062,1,Myocardial Infarction,43.0,male
+S0063,1,Myocardial Infarction,43.0,male
+S0064,1,Myocardial Infarction,69.0,male
+S0065,1,Myocardial Infarction,69.0,male
+S0066,1,Myocardial Infarction,69.0,male
+S0067,1,Myocardial Infarction,69.0,male
+S0068,1,Myocardial Infarction,52.0,male
+S0069,1,Myocardial Infarction,52.0,male
+S0070,1,Myocardial Infarction,52.0,male
+S0071,1,Myocardial Infarction,52.0,male
+S0072,1,Myocardial Infarction,76.0,male
+S0073,1,Myocardial Infarction,76.0,male
+S0074,1,Myocardial Infarction,76.0,male
+S0075,1,Myocardial Infarction,74.0,female
+S0076,1,Myocardial Infarction,74.0,female
+S0077,1,Myocardial Infarction,53.0,male
+S0078,1,Myocardial Infarction,53.0,male
+S0079,1,Myocardial Infarction,53.0,male
+S0080,1,Myocardial Infarction,49.0,male
+S0081,1,Myocardial Infarction,49.0,male
+S0082,1,Myocardial Infarction,49.0,male
+S0083,1,Myocardial Infarction,49.0,male
+S0084,1,Myocardial Infarction,49.0,male
+S0085,1,Myocardial Infarction,49.0,male
+S0086,1,Myocardial Infarction,63.0,male
+S0087,1,Myocardial Infarction,63.0,male
+S0088,1,Myocardial Infarction,63.0,male
+S0089,1,Myocardial Infarction,63.0,male
+S0090,1,Myocardial Infarction,65.0,male
+S0091,1,Myocardial Infarction,65.0,male
+S0092,1,Myocardial Infarction,65.0,male
+S0093,1,Myocardial Infarction,65.0,male
+S0094,1,Myocardial Infarction,49.0,male
+S0095,1,Myocardial Infarction,49.0,male
+S0096,1,Myocardial Infarction,49.0,male
+S0097,1,Myocardial Infarction,49.0,male
+S0098,1,Myocardial Infarction,60.0,male
+S0099,1,Myocardial Infarction,60.0,male
+S0100,1,Myocardial Infarction,60.0,male
+S0101,1,Myocardial Infarction,60.0,male
+S0102,1,Myocardial Infarction,49.0,male
+S0103,1,Myocardial Infarction,49.0,male
+S0104,1,Myocardial Infarction,49.0,male
+S0105,1,Myocardial Infarction,49.0,male
+S0106,1,Myocardial Infarction,40.0,male
+S0107,1,Myocardial Infarction,40.0,male
+S0108,1,Myocardial Infarction,40.0,male
+S0109,1,Myocardial Infarction,40.0,male
+S0110,1,Myocardial Infarction,75.0,male
+S0111,1,Myocardial Infarction,75.0,male
+S0112,1,Myocardial Infarction,75.0,male
+S0113,1,Myocardial Infarction,50.0,male
+S0114,1,Myocardial Infarction,50.0,male
+S0115,1,Myocardial Infarction,36.0,male
+S0116,1,Myocardial Infarction,36.0,male
+S0117,1,Myocardial Infarction,36.0,male
+S0118,1,Myocardial Infarction,61.0,male
+S0119,1,Myocardial Infarction,61.0,male
+S0120,1,Myocardial Infarction,61.0,male
+S0121,1,Myocardial Infarction,51.0,male
+S0122,1,Myocardial Infarction,51.0,male
+S0123,1,Myocardial Infarction,51.0,male
+S0124,1,Myocardial Infarction,51.0,male
+S0125,1,Myocardial Infarction,65.0,male
+S0126,1,Myocardial Infarction,65.0,male
+S0127,1,Myocardial Infarction,65.0,male
+S0128,1,Myocardial Infarction,65.0,male
+S0129,1,Myocardial Infarction,49.0,male
+S0130,1,Myocardial Infarction,49.0,male
+S0131,1,Myocardial Infarction,49.0,male
+S0132,1,Myocardial Infarction,49.0,male
+S0133,1,Myocardial Infarction,52.0,female
+S0134,1,Myocardial Infarction,52.0,female
+S0135,1,Myocardial Infarction,52.0,female
+S0136,1,Myocardial Infarction,66.0,female
+S0137,1,Myocardial Infarction,66.0,female
+S0138,1,Myocardial Infarction,66.0,female
+S0139,1,Myocardial Infarction,66.0,female
+S0140,1,Myocardial Infarction,44.0,male
+S0141,1,Myocardial Infarction,44.0,male
+S0142,1,Myocardial Infarction,44.0,male
+S0143,1,Myocardial Infarction,44.0,male
+S0144,1,Myocardial Infarction,64.0,female
+S0145,1,Myocardial Infarction,64.0,female
+S0146,1,Myocardial Infarction,64.0,female
+S0147,1,Myocardial Infarction,64.0,female
+S0148,1,Myocardial Infarction,86.0,male
+S0149,1,Myocardial Infarction,86.0,male
+S0150,1,Myocardial Infarction,86.0,male
+S0151,1,Myocardial Infarction,64.0,male
+S0152,1,Myocardial Infarction,64.0,male
+S0153,1,Myocardial Infarction,64.0,male
+S0154,1,Myocardial Infarction,64.0,male
+S0155,1,Myocardial Infarction,42.0,female
+S0156,1,Myocardial Infarction,42.0,female
+S0157,1,Myocardial Infarction,42.0,female
+S0158,1,Myocardial Infarction,42.0,female
+S0159,1,Myocardial Infarction,44.0,female
+S0160,1,Myocardial Infarction,44.0,female
+S0161,1,Myocardial Infarction,44.0,female
+S0162,1,Myocardial Infarction,44.0,female
+S0163,1,Myocardial Infarction,55.0,female
+S0164,1,Myocardial Infarction,55.0,female
+S0165,1,Myocardial Infarction,55.0,female
+S0166,1,Myocardial Infarction,55.0,female
+S0167,1,Myocardial Infarction,44.0,male
+S0168,1,Myocardial Infarction,66.0,male
+S0169,1,Myocardial Infarction,47.0,male
+S0170,1,Myocardial Infarction,47.0,male
+S0171,1,Myocardial Infarction,47.0,male
+S0172,1,Myocardial Infarction,47.0,male
+S0173,1,Myocardial Infarction,66.0,female
+S0174,1,Myocardial Infarction,48.0,female
+S0175,1,Myocardial Infarction,53.0,male
+S0176,1,Myocardial Infarction,52.0,female
+S0177,1,Myocardial Infarction,63.0,female
+S0178,1,Myocardial Infarction,54.0,male
+S0179,1,Myocardial Infarction,37.0,male
+S0180,1,Myocardial Infarction,68.0,female
+S0181,1,Myocardial Infarction,62.0,male
+S0182,1,Myocardial Infarction,72.0,male
+S0183,1,Myocardial Infarction,52.0,male
+S0184,1,Myocardial Infarction,52.0,male
+S0185,1,Myocardial Infarction,52.0,male
+S0186,1,Myocardial Infarction,52.0,male
+S0187,1,Myocardial Infarction,68.0,male
+S0188,1,Myocardial Infarction,68.0,male
+S0189,1,Myocardial Infarction,68.0,male
+S0190,1,Myocardial Infarction,59.0,male
+S0191,1,Myocardial Infarction,59.0,male
+S0192,1,Myocardial Infarction,59.0,male
+S0193,1,Myocardial Infarction,44.0,male
+S0194,1,Myocardial Infarction,62.0,male
+S0195,1,Myocardial Infarction,62.0,male
+S0196,1,Myocardial Infarction,62.0,male
+S0197,1,Myocardial Infarction,62.0,male
+S0198,1,Myocardial Infarction,52.0,male
+S0199,1,Myocardial Infarction,80.0,male
+S0200,1,Myocardial Infarction,40.0,male
+S0201,1,Myocardial Infarction,40.0,male
+S0202,1,Myocardial Infarction,40.0,male
+S0203,1,Myocardial Infarction,40.0,male
+S0204,1,Myocardial Infarction,63.0,male
+S0205,1,Myocardial Infarction,63.0,male
+S0206,1,Myocardial Infarction,63.0,male
+S0207,1,Myocardial Infarction,63.0,male
+S0208,1,Myocardial Infarction,80.0,female
+S0209,1,Myocardial Infarction,80.0,female
+S0210,1,Myocardial Infarction,80.0,female
+S0211,1,Myocardial Infarction,80.0,female
+S0212,1,Myocardial Infarction,50.0,male
+S0213,1,Myocardial Infarction,50.0,male
+S0214,1,Myocardial Infarction,50.0,male
+S0215,1,Myocardial Infarction,50.0,male
+S0216,1,Myocardial Infarction,43.0,male
+S0217,1,Myocardial Infarction,43.0,male
+S0218,1,Myocardial Infarction,43.0,male
+S0219,1,Myocardial Infarction,43.0,male
+S0220,1,Myocardial Infarction,65.0,male
+S0221,1,Myocardial Infarction,65.0,male
+S0222,1,Myocardial Infarction,65.0,male
+S0223,1,Myocardial Infarction,65.0,male
+S0224,1,Myocardial Infarction,68.0,male
+S0225,1,Myocardial Infarction,68.0,male
+S0226,1,Myocardial Infarction,68.0,male
+S0227,1,Myocardial Infarction,68.0,male
+S0228,1,Myocardial Infarction,75.0,male
+S0229,1,Myocardial Infarction,75.0,male
+S0230,1,Myocardial Infarction,75.0,male
+S0231,1,Myocardial Infarction,75.0,male
+S0232,1,Myocardial Infarction,48.0,male
+S0233,1,Myocardial Infarction,48.0,male
+S0234,1,Myocardial Infarction,48.0,male
+S0235,1,Myocardial Infarction,48.0,male
+S0236,1,Myocardial Infarction,53.0,male
+S0237,1,Myocardial Infarction,53.0,male
+S0238,1,Myocardial Infarction,53.0,male
+S0239,1,Myocardial Infarction,53.0,male
+S0240,1,Myocardial Infarction,65.0,male
+S0241,1,Myocardial Infarction,65.0,male
+S0242,1,Myocardial Infarction,65.0,male
+S0243,1,Myocardial Infarction,65.0,male
+S0244,1,Myocardial Infarction,45.0,male
+S0245,1,Myocardial Infarction,45.0,male
+S0246,1,Myocardial Infarction,45.0,male
+S0247,1,Myocardial Infarction,45.0,male
+S0248,1,Myocardial Infarction,55.0,male
+S0249,1,Myocardial Infarction,55.0,male
+S0250,1,Myocardial Infarction,55.0,male
+S0251,1,Myocardial Infarction,55.0,male
+S0252,1,Myocardial Infarction,56.0,female
+S0253,1,Myocardial Infarction,56.0,female
+S0254,1,Myocardial Infarction,56.0,female
+S0255,1,Myocardial Infarction,56.0,female
+S0256,1,Myocardial Infarction,66.0,female
+S0257,1,Myocardial Infarction,66.0,male
+S0258,1,Myocardial Infarction,66.0,male
+S0259,1,Myocardial Infarction,66.0,male
+S0260,1,Myocardial Infarction,54.0,male
+S0261,1,Myocardial Infarction,54.0,male
+S0262,1,Myocardial Infarction,54.0,male
+S0263,1,Myocardial Infarction,54.0,male
+S0264,1,Myocardial Infarction,80.0,female
+S0265,1,Myocardial Infarction,80.0,female
+S0266,1,Myocardial Infarction,80.0,female
+S0267,1,Myocardial Infarction,80.0,female
+S0268,1,Myocardial Infarction,51.0,male
+S0269,1,Myocardial Infarction,51.0,male
+S0270,1,Myocardial Infarction,51.0,male
+S0271,1,Myocardial Infarction,51.0,male
+S0272,1,Myocardial Infarction,78.0,female
+S0273,1,Myocardial Infarction,78.0,female
+S0274,1,Myocardial Infarction,78.0,female
+S0275,1,Myocardial Infarction,78.0,female
+S0276,1,Myocardial Infarction,44.0,female
+S0277,1,Myocardial Infarction,44.0,female
+S0278,1,Myocardial Infarction,44.0,female
+S0279,1,Myocardial Infarction,44.0,female
+S0280,1,Myocardial Infarction,48.0,male
+S0281,1,Myocardial Infarction,48.0,male
+S0282,1,Myocardial Infarction,48.0,male
+S0283,1,Myocardial Infarction,48.0,male
+S0284,1,Myocardial Infarction,48.0,male
+S0285,1,Myocardial Infarction,71.0,female
+S0286,1,Myocardial Infarction,71.0,female
+S0287,1,Myocardial Infarction,71.0,female
+S0288,1,Myocardial Infarction,71.0,female
+S0289,1,Myocardial Infarction,46.0,male
+S0290,1,Myocardial Infarction,46.0,male
+S0291,1,Myocardial Infarction,46.0,male
+S0292,1,Myocardial Infarction,46.0,male
+S0293,1,Myocardial Infarction,43.0,male
+S0294,1,Myocardial Infarction,43.0,male
+S0295,1,Myocardial Infarction,43.0,male
+S0296,1,Myocardial Infarction,43.0,male
+S0297,1,Myocardial Infarction,68.0,male
+S0298,1,Myocardial Infarction,68.0,male
+S0299,1,Myocardial Infarction,68.0,male
+S0300,1,Myocardial Infarction,68.0,male
+S0301,1,Myocardial Infarction,63.0,female
+S0302,1,Myocardial Infarction,63.0,female
+S0303,1,Myocardial Infarction,63.0,female
+S0304,1,Myocardial Infarction,63.0,female
+S0305,1,Myocardial Infarction,52.0,male
+S0306,1,Myocardial Infarction,52.0,male
+S0307,1,Myocardial Infarction,52.0,male
+S0308,1,Myocardial Infarction,52.0,male
+S0309,1,Myocardial Infarction,72.0,female
+S0310,1,Myocardial Infarction,72.0,female
+S0311,1,Myocardial Infarction,72.0,female
+S0312,1,Myocardial Infarction,57.0,male
+S0313,1,Myocardial Infarction,57.0,male
+S0314,1,Myocardial Infarction,57.0,male
+S0315,1,Myocardial Infarction,72.0,female
+S0316,1,Myocardial Infarction,52.0,male
+S0317,0,Sinus Rhythm,58.0,male
+S0318,0,Sinus Rhythm,32.0,female
+S0319,3,Other Cardiac Abnormality,46.0,male
+S0320,3,Other Cardiac Abnormality,41.0,female
+S0321,1,Myocardial Infarction,77.0,male
+S0322,3,Other Cardiac Abnormality,17.0,male
+S0323,3,Other Cardiac Abnormality,57.0,
+S0324,1,Myocardial Infarction,75.0,male
+S0325,3,Other Cardiac Abnormality,59.0,male
+S0326,2,Coronary Artery Disease,65.0,female
+S0327,2,Coronary Artery Disease,65.0,female
+S0328,3,Other Cardiac Abnormality,68.0,female
+S0329,3,Other Cardiac Abnormality,74.0,female
+S0330,0,Sinus Rhythm,54.0,male
+S0331,0,Sinus Rhythm,37.0,male
+S0332,0,Sinus Rhythm,37.0,male
+S0333,2,Coronary Artery Disease,70.0,male
+S0335,1,Myocardial Infarction,72.0,male
+S0336,0,Sinus Rhythm,69.0,female
+S0337,0,Sinus Rhythm,68.0,male
+S0338,3,Other Cardiac Abnormality,61.0,female
+S0340,2,Coronary Artery Disease,62.0,male
+S0341,3,Other Cardiac Abnormality,32.0,female
+S0342,3,Other Cardiac Abnormality,32.0,female
+S0343,1,Myocardial Infarction,63.0,male
+S0344,3,Other Cardiac Abnormality,53.0,male
+S0345,2,Coronary Artery Disease,75.0,male
+S0346,0,Sinus Rhythm,26.0,male
+S0347,3,Other Cardiac Abnormality,31.0,male
+S0348,1,Myocardial Infarction,54.0,female
+S0350,3,Other Cardiac Abnormality,52.0,male
+S0351,1,Myocardial Infarction,84.0,male
+S0352,1,Myocardial Infarction,85.0,female
+S0353,1,Myocardial Infarction,75.0,female
+S0354,1,Myocardial Infarction,46.0,male
+S0355,1,Myocardial Infarction,54.0,male
+S0358,1,Myocardial Infarction,63.0,male
+S0360,3,Other Cardiac Abnormality,81.0,male
+S0361,1,Myocardial Infarction,58.0,male
+S0362,1,Myocardial Infarction,53.0,male
+S0363,1,Myocardial Infarction,53.0,male
+S0364,0,Sinus Rhythm,36.0,male
+S0365,3,Other Cardiac Abnormality,66.0,female
+S0366,1,Myocardial Infarction,79.0,female
+S0367,3,Other Cardiac Abnormality,52.0,male
+S0369,0,Sinus Rhythm,37.0,male
+S0370,0,Sinus Rhythm,17.0,male
+S0371,3,Other Cardiac Abnormality,87.0,male
+S0372,1,Myocardial Infarction,64.0,male
+S0373,1,Myocardial Infarction,64.0,male
+S0374,3,Other Cardiac Abnormality,73.0,male
+S0375,1,Myocardial Infarction,55.0,male
+S0377,1,Myocardial Infarction,68.0,female
+S0380,0,Sinus Rhythm,26.0,male
+S0381,0,Sinus Rhythm,26.0,male
+S0382,0,Sinus Rhythm,57.0,male
+S0384,3,Other Cardiac Abnormality,75.0,female
+S0385,3,Other Cardiac Abnormality,75.0,female
+S0386,0,Sinus Rhythm,54.0,female
+S0387,0,Sinus Rhythm,54.0,female
+S0388,0,Sinus Rhythm,57.0,male
+S0389,3,Other Cardiac Abnormality,64.0,female
+S0390,0,Sinus Rhythm,50.0,male
+S0391,0,Sinus Rhythm,57.0,female
+S0392,0,Sinus Rhythm,26.0,male
+S0393,0,Sinus Rhythm,26.0,male
+S0394,0,Sinus Rhythm,26.0,male
+S0395,3,Other Cardiac Abnormality,57.0,female
+S0397,3,Other Cardiac Abnormality,35.0,female
+S0400,0,Sinus Rhythm,37.0,male
+S0401,0,Sinus Rhythm,37.0,male
+S0402,0,Sinus Rhythm,37.0,male
+S0403,0,Sinus Rhythm,37.0,male
+S0404,0,Sinus Rhythm,37.0,male
+S0405,0,Sinus Rhythm,37.0,male
+S0406,0,Sinus Rhythm,37.0,male
+S0409,0,Sinus Rhythm,29.0,male
+S0410,1,Myocardial Infarction,57.0,female
+S0411,0,Sinus Rhythm,81.0,female
+S0412,0,Sinus Rhythm,22.0,female
+S0414,3,Other Cardiac Abnormality,62.0,male
+S0415,3,Other Cardiac Abnormality,51.0,male
+S0416,1,Myocardial Infarction,61.0,male
+S0421,1,Myocardial Infarction,59.0,female
+S0423,1,Myocardial Infarction,71.0,female
+S0425,1,Myocardial Infarction,51.0,male
+S0426,1,Myocardial Infarction,51.0,male
+S0427,0,Sinus Rhythm,57.0,female
+S0428,0,Sinus Rhythm,57.0,female
+S0429,3,Other Cardiac Abnormality,57.0,male
+S0431,3,Other Cardiac Abnormality,39.0,male
+S0432,3,Other Cardiac Abnormality,39.0,male
+S0433,3,Other Cardiac Abnormality,29.0,male
+S0434,3,Other Cardiac Abnormality,29.0,male
+S0435,3,Other Cardiac Abnormality,32.0,male
+S0436,3,Other Cardiac Abnormality,67.0,male
+S0437,1,Myocardial Infarction,63.0,male
+S0438,3,Other Cardiac Abnormality,32.0,male
+S0439,1,Myocardial Infarction,46.0,male
+S0440,3,Other Cardiac Abnormality,46.0,male
+S0441,3,Other Cardiac Abnormality,46.0,male
+S0442,3,Other Cardiac Abnormality,51.0,male
+S0443,3,Other Cardiac Abnormality,56.0,male
+S0444,1,Myocardial Infarction,68.0,male
+S0445,2,Coronary Artery Disease,66.0,male
+S0446,3,Other Cardiac Abnormality,58.0,male
+S0447,0,Sinus Rhythm,35.0,male
+S0448,2,Coronary Artery Disease,82.0,male
+S0449,3,Other Cardiac Abnormality,73.0,female
+S0450,3,Other Cardiac Abnormality,62.0,female
+S0451,2,Coronary Artery Disease,70.0,male
+S0452,2,Coronary Artery Disease,66.0,male
+S0453,2,Coronary Artery Disease,76.0,male
+S0454,3,Other Cardiac Abnormality,63.0,male
+S0455,3,Other Cardiac Abnormality,60.0,female
+S0456,1,Myocardial Infarction,56.0,male
+S0457,1,Myocardial Infarction,56.0,male
+S0458,3,Other Cardiac Abnormality,38.0,female
+S0459,3,Other Cardiac Abnormality,56.0,female
+S0460,1,Myocardial Infarction,62.0,male
+S0461,2,Coronary Artery Disease,52.0,male
+S0462,2,Coronary Artery Disease,73.0,male
+S0463,0,Sinus Rhythm,55.0,male
+S0464,0,Sinus Rhythm,55.0,male
+S0465,1,Myocardial Infarction,68.0,male
+S0466,1,Myocardial Infarction,57.0,male
+S0467,3,Other Cardiac Abnormality,70.0,female
+S0468,0,Sinus Rhythm,24.0,male
+S0469,0,Sinus Rhythm,24.0,male
+S0470,0,Sinus Rhythm,24.0,male
+S0471,0,Sinus Rhythm,24.0,male
+S0472,0,Sinus Rhythm,24.0,male
+S0473,0,Sinus Rhythm,34.0,male
+S0474,0,Sinus Rhythm,30.0,male
+S0475,0,Sinus Rhythm,25.0,female
+S0476,0,Sinus Rhythm,25.0,female
+S0477,0,Sinus Rhythm,25.0,female
+S0478,0,Sinus Rhythm,47.0,male
+S0479,0,Sinus Rhythm,29.0,male
+S0480,0,Sinus Rhythm,59.0,male
+S0481,0,Sinus Rhythm,28.0,male
+S0482,0,Sinus Rhythm,33.0,male
+S0483,0,Sinus Rhythm,33.0,male
+S0484,0,Sinus Rhythm,28.0,female
+S0485,0,Sinus Rhythm,52.0,female
+S0486,0,Sinus Rhythm,44.0,male
+S0487,0,Sinus Rhythm,30.0,male
+S0488,0,Sinus Rhythm,30.0,male
+S0489,0,Sinus Rhythm,54.0,male
+S0490,0,Sinus Rhythm,48.0,female
+S0491,0,Sinus Rhythm,64.0,male
+S0493,3,Other Cardiac Abnormality,53.0,male
+S0494,0,Sinus Rhythm,40.0,male
+S0495,0,Sinus Rhythm,40.0,male
+S0496,0,Sinus Rhythm,40.0,male
+S0497,0,Sinus Rhythm,54.0,male
+S0498,3,Other Cardiac Abnormality,62.0,male
+S0499,3,Other Cardiac Abnormality,57.0,male
+S0500,0,Sinus Rhythm,69.0,male
+S0501,3,Other Cardiac Abnormality,64.0,female
+S0502,3,Other Cardiac Abnormality,68.0,male
+S0503,3,Other Cardiac Abnormality,42.0,male
+S0504,1,Myocardial Infarction,58.0,female
+S0505,0,Sinus Rhythm,57.0,male
+S0506,1,Myocardial Infarction,51.0,male
+S0507,3,Other Cardiac Abnormality,41.0,female
+S0508,0,Sinus Rhythm,37.0,male
+S0509,0,Sinus Rhythm,45.0,male
+S0510,1,Myocardial Infarction,57.0,male
+S0511,0,Sinus Rhythm,68.0,male
+S0512,0,Sinus Rhythm,67.0,female
+S0513,1,Myocardial Infarction,55.0,male
+S0514,3,Other Cardiac Abnormality,61.0,male
+S0515,1,Myocardial Infarction,60.0,male
+S0518,1,Myocardial Infarction,69.0,male
+S0519,1,Myocardial Infarction,57.0,male
+S0521,0,Sinus Rhythm,57.0,male
+S0522,0,Sinus Rhythm,57.0,male
+S0526,0,Sinus Rhythm,35.0,female
+S0527,0,Sinus Rhythm,35.0,female
+S0528,0,Sinus Rhythm,35.0,female
+S0529,0,Sinus Rhythm,35.0,female
+S0530,1,Myocardial Infarction,67.0,male
+S0532,1,Myocardial Infarction,61.0,male
+S0533,1,Myocardial Infarction,82.0,male
+S0534,0,Sinus Rhythm,48.0,male
+S0535,0,Sinus Rhythm,48.0,male
+S0536,0,Sinus Rhythm,48.0,male
+S0538,3,Other Cardiac Abnormality,56.0,male
+S0539,1,Myocardial Infarction,78.0,female
+S0540,1,Myocardial Infarction,78.0,female
+S0541,3,Other Cardiac Abnormality,67.0,male
+S0542,3,Other Cardiac Abnormality,69.0,female
+S0543,1,Myocardial Infarction,60.0,male
+S0544,1,Myocardial Infarction,69.0,male
+S0545,1,Myocardial Infarction,66.0,male
+S0546,1,Myocardial Infarction,66.0,male
+S0547,1,Myocardial Infarction,75.0,male
+S0548,1,Myocardial Infarction,75.0,male
+S0549,1,Myocardial Infarction,61.0,female

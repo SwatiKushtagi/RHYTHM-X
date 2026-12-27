@@ -1,0 +1,20 @@
+{
+    "model": "PTBXL_CNN_BiLSTM_V3",
+    "input_file": "S:\\ECG_Multimodel\\testing\\external\\patient_01.csv",
+    "input_shape": [
+        5000,
+        12
+    ],
+    "predicted_class": "NORM",
+    "description": "Normal ECG",
+    "confidence": 0.9562865495681763,
+    "confidence_percent": 95.62865495681763,
+    "confidence_level": "High",
+    "probabilities": {
+        "NORM": 0.9562865495681763,
+        "MI": 0.006574632599949837,
+        "HYP": 0.010621950030326843,
+        "CD": 0.020122665911912918,
+        "STTC": 0.006394322495907545
+    }
+}
